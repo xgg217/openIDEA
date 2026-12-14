@@ -1,0 +1,75 @@
+{
+  "actionsOnSave": {
+    "optimizeImports": true,
+    "rearrange": true
+  },
+  "editor": {
+    "appearance": {
+      "renderDocComments": true
+    },
+    "codeStyle": {
+      "languages": {
+        "java": {
+          "formatter": "intellij"
+        }
+      }
+    },
+    "colorOverrides": {
+      "dark": {
+        "className": {
+          "bold": true,
+          "foreground": "#4a86e8"
+        },
+        "constant": {
+          "bold": true
+        },
+        "functionCall": {
+          "bold": true,
+          "foreground": "#f1afef"
+        },
+        "functionDeclaration": {
+          "bold": true
+        },
+        "globalVariable": {
+          "bold": true,
+          "foreground": "#c77dbb"
+        },
+        "java.className": {
+          "foreground": "#56b6c2"
+        },
+        "java.functionCall": {
+          "foreground": "#4a86e8"
+        },
+        "java.instanceFinalField": {
+          "bold": true
+        },
+        "java.keyword": {
+          "bold": true
+        },
+        "java.staticField": {
+          "bold": true
+        },
+        "java.staticFinalField": {
+          "bold": true
+        },
+        "java.typeParameter": {
+          "bold": false,
+          "foreground": "#cf8e6d"
+        },
+        "packageReference": {
+          "bold": true
+        },
+        "staticField": {
+          "bold": true
+        }
+      }
+    },
+    "fontFamily": "Maple Mono NF CN",
+    "fontSize": 14,
+    "formatOnSave": true,
+    "showWhitespace": true,
+    "tabs": {
+      "previewTab": false
+    }
+  }
+}

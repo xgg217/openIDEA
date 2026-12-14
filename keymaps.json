@@ -1,0 +1,11 @@
+{
+  "keymapOverrides": {
+    "editor.nextSplitter": [],
+    "editor.prevSplitter": [],
+    "file.projectStructure": [],
+    "file.save": [],
+    "layout.saveCurrent": [
+      "Ctrl+S"
+    ]
+  }
+}

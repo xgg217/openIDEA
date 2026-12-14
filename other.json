@@ -1,0 +1,13 @@
+{
+  "general": {
+    "autoCheckUpdates": false
+  },
+  "notifications": {
+    "groups": {
+      "system": {
+        "display": "none",
+        "log": true
+      }
+    }
+  }
+}

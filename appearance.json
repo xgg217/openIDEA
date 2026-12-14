@@ -1,0 +1,24 @@
+{
+  "appearance": {
+    "locale": "zh",
+    "mainToolbar": {
+      "center": [],
+      "hidden": [
+        "agents.newTask"
+      ],
+      "left": [
+        "project",
+        "vcs.branch"
+      ],
+      "right": [
+        "build.project",
+        "run.widget"
+      ]
+    },
+    "statusBarWidgets": {
+      "perf.memory": true,
+      "vim.mode": false
+    },
+    "theme": "dark"
+  }
+}
