@@ -5,7 +5,10 @@
   },
   "editor": {
     "appearance": {
-      "renderDocComments": true
+      "rainbowIndentGuides": true,
+      "renderDocComments": true,
+      "smoothCaretBlinking": true,
+      "smoothCaretMovement": true
     },
     "codeStyle": {
       "languages": {
