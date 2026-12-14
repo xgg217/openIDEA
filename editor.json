@@ -69,6 +69,7 @@
     "formatOnSave": true,
     "showWhitespace": true,
     "tabs": {
+      "markModified": true,
       "previewTab": false
     }
   }
