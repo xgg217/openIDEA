@@ -70,6 +70,9 @@
     "fontFamily": "Maple Mono NF CN",
     "fontSize": 14,
     "formatOnSave": true,
+    "general": {
+      "softWrapFiles": "*.md; *.txt; *.rst; *.adoc;*.java"
+    },
     "showWhitespace": true,
     "tabs": {
       "markModified": true,
