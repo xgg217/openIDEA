@@ -70,6 +70,7 @@
         }
       }
     },
+    "colorScheme": "plugin-scheme:ffgenius.one-dark-pro-theme/one-dark-pro-night-flat",
     "fontFamily": "Maple Mono NF CN",
     "fontSize": 14,
     "formatOnSave": true,
