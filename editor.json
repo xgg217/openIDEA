@@ -71,7 +71,7 @@
       }
     },
     "fontFamily": "Maple Mono NF CN",
-    "fontSize": 14,
+    "fontSize": 13,
     "formatOnSave": true,
     "general": {
       "softWrapFiles": "*.md; *.txt; *.rst; *.adoc;*.java"

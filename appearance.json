@@ -1,5 +1,7 @@
 {
   "appearance": {
+    "compactMode": true,
+    "differentToolWindowBackground": true,
     "locale": "zh",
     "mainToolbar": {
       "center": [],
