@@ -64,6 +64,9 @@
         },
         "staticField": {
           "bold": true
+        },
+        "todo": {
+          "bold": true
         }
       }
     },
