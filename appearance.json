@@ -21,6 +21,6 @@
       "perf.memory": true,
       "vim.mode": false
     },
-    "theme": "dark"
+    "theme": "plugin:ffgenius.one-dark-pro-theme/one-dark-pro-flat"
   }
 }
