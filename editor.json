@@ -71,11 +71,12 @@
       }
     },
     "fontFamily": "Maple Mono NF CN",
-    "fontSize": 13,
+    "fontSize": 14,
     "formatOnSave": true,
     "general": {
       "softWrapFiles": "*.md; *.txt; *.rst; *.adoc;*.java"
     },
+    "lineHeight": 20,
     "showWhitespace": true,
     "tabs": {
       "markModified": true,
