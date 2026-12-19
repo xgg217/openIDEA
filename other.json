@@ -13,5 +13,8 @@
         "log": true
       }
     }
+  },
+  "toolDownloads": {
+    "autoCheckUpdates": false
   }
 }
