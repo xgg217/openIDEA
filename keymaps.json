@@ -1,5 +1,5 @@
 {
-  "keymap": "intellij-classic-macos",
+  "keymap": "intellij-windows",
   "keymapOverrides": {
     "editor.nextSplitter": [],
     "editor.prevSplitter": [],
